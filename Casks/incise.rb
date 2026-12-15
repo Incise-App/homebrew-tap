@@ -1,6 +1,6 @@
 cask "incise" do
-  version "1.17.1"
-  sha256 "42f077ca48788e1767f6aa83c07f8c642819a968954830b7ec8ae0f581b7faed"
+  version "1.18.0"
+  sha256 "c7c946d2ecd7bf07a4d2caa446276975b751d52e11dc0d07f69fcc64ff54cdd9"
 
   url "https://github.com/Incise-App/homebrew-tap/releases/download/v#{version}/Incise.dmg"
   name "Incise"
